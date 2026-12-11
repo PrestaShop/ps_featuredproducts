@@ -6,7 +6,7 @@ Pick a category and highlight its items, enhance customer experience with a live
 
 ## Compatibility
 
-PrestaShop: `1.7.1.0` or later
+PrestaShop: `8.2.0` or later
 
 ## Reporting issues
 
